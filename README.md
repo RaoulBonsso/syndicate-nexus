@@ -1,6 +1,8 @@
 # 🧠 SyndicateNexus
 
 > **Le premier Operating System à Agents IA pour équipes tech.**
+>
+> 🎯 **[Suivre le projet en direct](https://syndicate-nexus-tracker.vercel.app)**
 > Demande ce que tu veux en langage naturel. Une crew d'agents spécialisés pense, code, documente, surveille et déploie — en autonomie, sous ta supervision.
 
 ---
