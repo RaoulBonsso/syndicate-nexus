@@ -1,0 +1,24 @@
+# Règles locales du projet SyndicateNexus
+
+## Général
+- Respecter THE_CODE.md et les directives du Syndicate.
+- Tous les secrets dans .env, jamais dans le code.
+- Commits conventionnels : feat:, fix:, docs:, refactor:, test:, chore:.
+- TDD obligatoire : un test par fonctionnalité.
+- Documentation obligatoire pour chaque API publique.
+
+## Structure
+- Un service = un dossier dans /services.
+- Chaque service a son propre README, Dockerfile et tests.
+- Les diagrammes Mermaid vont dans /docs/architecture.
+
+## Langages
+- Java : Spring Boot, Maven, tests JUnit.
+- Python : FastAPI, pytest, type hints.
+- JavaScript/TypeScript : Next.js, Node.js/Fastify, Jest.
+- Rust : Axum/Tokio, tests unitaires.
+
+## Communication inter-services
+- Synchrone : REST/JSON via l'orchestrateur.
+- Asynchrone : NATS JetStream pour les tâches longues.
+- Chaque service expose /health et /metrics.

@@ -1,0 +1,9 @@
+# Règles locales du projet SyndicateNexus — Kimi
+
+1. Lire THE_CODE.md avant toute action significative.
+2. Consulter Shared_Context d'Obsidian pour synchronisation avec Claude/Gemini.
+3. Privilégier la vitesse sans sacrifier la qualité.
+4. Créer des commits atomiques et conventionnels.
+5. Documenter les décisions d'architecture dans /docs/architecture et Obsidian.
+6. Ne jamais exposer de secrets.
+7. Tester chaque service avant de passer au suivant.
