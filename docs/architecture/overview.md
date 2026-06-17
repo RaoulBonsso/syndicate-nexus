@@ -80,7 +80,7 @@ graph TB
 | Scribe | Python / FastAPI | Traitement NLP, génération de texte |
 | Forge | Java / Spring Boot | Robustesse, type safety, écosystème entreprise |
 | Sentinel | Rust / Axum | Performance extrême, monitoring, faible empreinte mémoire |
-| Front | Next.js 14 / TypeScript | SSR, React, déploiement Vercel |
+| Front | Next.js 14 / TypeScript | SSR, React, déploiement GitHub Pages / Vercel |
 
 ## Sécurité
 
@@ -88,6 +88,13 @@ graph TB
 - Autorisation RBAC simple : `viewer`, `operator`, `admin`.
 - Tous les secrets sont injectés via variables d'environnement.
 - Pas de secrets dans Git.
+
+## Déploiement
+
+- **GitHub Container Registry (GHCR)** : images Docker de tous les services
+- **GitHub Pages** ou **Vercel** : frontend statique
+- **Cloud serverless** (Render, Railway, Fly.io) : backend si démo publique requise
+- **VPS OVH** : optionnel, uniquement si nécessaire pour Hermes
 
 ## Scalabilité future
 

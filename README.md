@@ -20,7 +20,7 @@
 | 🔥 **Quatre langages, un seul cerveau** | Java · Python · JavaScript · Rust communiquent via API/events |
 | 🛡️ **Auto-réparation et observabilité** | Rust monitor, circuit breakers, retries, métriques temps réel |
 | 📱 **Dashboard temps réel** | Next.js + WebSocket pour voir les agents travailler |
-| 🚀 **Déployé en production** | CI/CD GitHub Actions, VPS OVH, Vercel, open-source ready |
+| 🚀 **Déployé en production** | CI/CD GitHub Actions, GHCR, GitHub Pages / Vercel, open-source ready |
 
 ---
 
@@ -76,7 +76,7 @@ graph TB
 - **Données** : PostgreSQL · Redis · Qdrant · Firebase Auth (défaut système)
 - **Message Queue** : NATS ou RabbitMQ
 - **DevOps** : Docker · Docker Compose · GitHub Actions · Prometheus · Grafana
-- **Déploiement** : Vercel (front) · VPS OVH 51.77.194.135 (back) · GitHub Container Registry
+- **Déploiement** : GitHub Container Registry (images) · GitHub Pages / Vercel (front) · Cloud serverless ou VPS si besoin (optionnel, réservé à Hermes)
 
 ---
 

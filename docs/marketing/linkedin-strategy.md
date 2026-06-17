@@ -46,12 +46,12 @@ Ton LinkedIn doit montrer :
 
 ### Post #4 — Jour 16
 **Thème** : Déploiement
-**Accroche** : *"De mon laptop au VPS en production en 21 jours."*
+**Accroche** : *"De mon laptop à GitHub en production en 21 jours."*
 **Contenu** :
-- Stack de déploiement (Vercel + OVH + GitHub Actions)
+- Stack de déploiement (GitHub Actions + GHCR + GitHub Pages / Vercel)
 - CI/CD expliquée simplement
-- Chiffres : builds, containers, uptime
-**Hashtags** : #CICD #DevOps #Vercel #OVH #GitHubActions
+- Chiffres : builds, containers, images publiées
+**Hashtags** : #CICD #DevOps #GitHubActions #GHCR #GitHubPages
 
 ### Post #5 — Jour 18
 **Thème** : Collaboration multi-agents

@@ -46,8 +46,9 @@ Déployer en production, créer la démo, publier, préparer l'open source.
 
 | Jour | Tâche | Statut | Livrable |
 |---|---|---|---|
-| J11 | Pipeline de déploiement Vercel (front) | 🔲 Todo | Front en production |
-| J12 | Déploiement VPS OVH (services Docker) | 🔲 Todo | Back en production |
+| J11 | Build & push images Docker sur GitHub Container Registry | 🔲 Todo | Images GHCR publiées |
+| J12 | Déploiement front sur GitHub Pages / Vercel | 🔲 Todo | Front en production |
+| J12b | Déploiement backend sur cloud serverless (Render/Railway/Fly.io) — optionnel | 🔲 Todo | Back démo publique si besoin |
 | J13 | Observabilité : Prometheus + Grafana | 🔲 Todo | Dashboard de monitoring |
 | J14 | Scénarios de démo : 3 use cases filmés | 🔲 Todo | Vidéos/GIFs de démo |
 | J15 | Tests de charge, résilience, circuit breakers | 🔲 Todo | Rapport de stabilité |

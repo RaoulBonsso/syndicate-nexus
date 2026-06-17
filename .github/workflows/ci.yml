@@ -6,6 +6,16 @@ on:
   pull_request:
     branches: [main, dev]
 
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+  packages: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
 env:
   REGISTRY: ghcr.io
   IMAGE_PREFIX: ghcr.io/${{ github.repository }}
@@ -75,26 +85,49 @@ jobs:
           cache-from: type=gha
           cache-to: type=gha,mode=max
 
-  deploy-staging:
+  deploy-front-github-pages:
     runs-on: ubuntu-latest
     needs: build-and-push
-    if: github.ref == 'refs/heads/dev'
-    environment: staging
+    if: github.ref == 'refs/heads/main'
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Deploy to staging VPS
-        run: |
-          echo "Déploiement staging à implémenter"
-          # ssh + docker compose pull/up
 
-  deploy-production:
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install & build front
+        run: |
+          cd services/front
+          npm ci
+          npm run build
+        env:
+          NEXT_PUBLIC_API_URL: ${{ secrets.NEXT_PUBLIC_API_URL }}
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./services/front/dist
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  deploy-cloud-serverless:
     runs-on: ubuntu-latest
     needs: build-and-push
     if: github.ref == 'refs/heads/main'
     environment: production
     steps:
       - uses: actions/checkout@v4
-      - name: Deploy to production VPS
+      - name: Deploy to cloud serverless
         run: |
-          echo "Déploiement production à implémenter"
-          # ssh + docker compose pull/up
+          echo "Déploiement cloud serverless à implémenter (Render/Railway/Fly.io)"
+          echo "VPS optionnel, uniquement si nécessaire pour Hermes"

@@ -15,7 +15,7 @@ Aujourd'hui, je suis fier de vous présenter la V1 de **SyndicateNexus** :
 ✅ Dashboard temps réel
 ✅ Crew d'agents IA collaborative
 ✅ CI/CD complète
-✅ Déployé sur Vercel + VPS OVH
+✅ Déployé via GitHub Actions + GHCR + GitHub Pages / Vercel
 ✅ Documentation complète
 
 🔗 Lien vers le repo : [à compléter]
